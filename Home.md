@@ -1,5 +1,7 @@
 Welcome to the LDA wiki!
+
 代码实现如下：
+
 lncRNA_disease<-read.table(file = "D:/科研论文/实验数据/TPGLDA-master/data/known_lncRNA_disease_interaction.txt",sep="")
 
 lncRNAsimilarity<-read.table(file = "D:/科研论文/实验数据/TPGLDA-master/data/lncRNAsimilarity.txt",sep="")
