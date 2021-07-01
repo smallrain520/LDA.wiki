@@ -1,18 +1,31 @@
 Welcome to the LDA wiki!
 代码实现如下：
 lncRNA_disease<-read.table(file = "D:/科研论文/实验数据/TPGLDA-master/data/known_lncRNA_disease_interaction.txt",sep="")
+
 lncRNAsimilarity<-read.table(file = "D:/科研论文/实验数据/TPGLDA-master/data/lncRNAsimilarity.txt",sep="")
+
 diseasesimilarity<-read.table(file = "D:/科研论文/实验数据/TPGLDA-master/data/diseasesimilarity.txt",sep="")
+
 lncRNA_name<-read.table(file = "D:/科研论文/实验数据/TPGLDA-master/data/lncRNA_115.txt",sep="")
+
 disease_name<-read.csv(file = "D:/科研论文/实验数据/TPGLDA-master/data/disease_178.txt",header = F)
+
 lncRNA_lncRNA<-lncRNAsimilarity
+
 disease_disease<-diseasesimilarity
+
 LncRNA_293<-cbind(lncRNA_lncRNA,lncRNA_disease)
+
 LncRNA_293<-cbind(lncRNA_name[,1],LncRNA_652)
+
 disease_lncRNA<-t(lncRNA_disease)
+
 disease_293<-cbind(disease_lncRNA,disease_disease)
+
 disease_293<-cbind(disease_name[,1],disease_652)
+
 lncRNA_disease_All<-merge(x=LncRNA_652,y=disease_652,by=NULL)
+
 d1<-subset(lncRNA_disease_All,select = 1)
 d2<-subset(lncRNA_disease_All,select = 295)
 d3<-subset(lncRNA_disease_All,select = c(-1,-295))
